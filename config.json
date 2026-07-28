@@ -12,8 +12,8 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "𝐍𝐚𝐠𝐢𝐧━━ᥫ᭡💋🐍",
-  "prefix": "-",
+  "nickNameBot": "Alya",
+  "prefix": "!",
   "adminOnly": {
     "enable": false,
     "ignoreCommand": []
@@ -21,7 +21,7 @@
   "adminBot": [
     "61590777101909",
     "61590777101909",
-    "61590777101909"
+    "61591641306465"
   ],
   "reactUnsend": {
     "enable": true,
